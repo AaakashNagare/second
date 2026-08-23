@@ -1,0 +1,55 @@
+{
+  "generatedAt": "2026-08-23T09:33:37.522Z",
+  "hdris": {
+    "day": {
+      "path": "/assets/hdri/day.hdr",
+      "source": "farm_field_puresky",
+      "resolution": "1k",
+      "note": "Daylight through the curtain wall"
+    },
+    "evening": {
+      "path": "/assets/hdri/evening.hdr",
+      "source": "evening_road_01_puresky",
+      "resolution": "1k",
+      "note": "Golden-hour mode"
+    },
+    "studio": {
+      "path": "/assets/hdri/studio.hdr",
+      "source": "brown_photostudio_02",
+      "resolution": "1k",
+      "note": "Clean reflections for vehicle inspection"
+    }
+  },
+  "textures": {
+    "floor-marble": {
+      "maps": {
+        "diff": "/assets/textures/floor-marble/diff.jpg",
+        "arm": "/assets/textures/floor-marble/arm.jpg",
+        "nor": "/assets/textures/floor-marble/nor.jpg"
+      },
+      "source": "marble_01",
+      "resolution": "1k",
+      "note": "Polished showroom floor"
+    },
+    "wood-slat": {
+      "maps": {
+        "diff": "/assets/textures/wood-slat/diff.jpg",
+        "arm": "/assets/textures/wood-slat/arm.jpg",
+        "nor": "/assets/textures/wood-slat/nor.jpg"
+      },
+      "source": "dark_wood",
+      "resolution": "1k",
+      "note": "Walnut slat feature wall"
+    },
+    "wall-plaster": {
+      "maps": {
+        "diff": "/assets/textures/wall-plaster/diff.jpg",
+        "arm": "/assets/textures/wall-plaster/arm.jpg",
+        "nor": "/assets/textures/wall-plaster/nor.jpg"
+      },
+      "source": "beige_wall_001",
+      "resolution": "1k",
+      "note": "Interior plaster walls"
+    }
+  }
+}
